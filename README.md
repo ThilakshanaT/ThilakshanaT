@@ -5,7 +5,7 @@
 ![](icons/tootee3.gif)
 
 <h3 align="center"> An AI & ML Enthusiast | Lifelong Learner</h3>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
+<img src="icons/Office_Workspace.gif" width="1000">
 <h2 align="left" id="macropower-tech">Favorite Tech </h2>
 
 > Tools, languages, and other things that I work with.
