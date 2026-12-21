@@ -2,10 +2,10 @@
 <h1 align="center">Hi <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30">, Welcome to my github ! </h1>
 <br><br>
 
-![](icons/tootee3.gif)
+![](icons/Office_Workspace.gif)
 
 <h3 align="center"> An AI & ML Enthusiast | Lifelong Learner</h3>
-<img src="icons/Office_Workspace.gif" width="1000">
+<img src="" width="1000">
 <h2 align="left" id="macropower-tech">Favorite Tech </h2>
 
 > Tools, languages, and other things that I work with.
